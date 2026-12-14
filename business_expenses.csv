@@ -1,0 +1,11 @@
+Business Expense Tracker & Analysis,,
+Expense Name,Category,Amount
+office rent,office,12000
+internet,technology,1500
+stationery,office,800
+advertising,marketing,3000
+software,technology,2500
+,,
+Total Expense,,19800
+Highest Expense,,12000
+Average Expense,,3960
